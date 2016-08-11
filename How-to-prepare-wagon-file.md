@@ -19,9 +19,9 @@
 
 The wagon file with extension *.wgn will be created.
 
+**The wagon file is suitable for Ubuntu and Centos.**
+
 # Install wagon file
 
 ### Copy wagon file to destination machine and install it:
 > wagon install -s mywagon.wgn
-
-**The wagon file is suitable for Ubuntu and Centos.**
